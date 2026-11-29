@@ -45,6 +45,21 @@ streamlit community cloud reads these from github and runs the app for you
 
 ---
 
+## Why not Google Colab?
+
+* A **notebook** runs code once and shows the output below each cell
+* A **Streamlit app** is a web page that keeps running, re-running your script every time someone clicks a widget, so it needs a server
+* **Streamlit Community Cloud** is that server: you edit on GitHub, **Commit changes**, and your app updates in about a minute
+
+**Colab is still useful:** try out an Altair plot there first, then paste the code into `streamlit_app.py`.
+
+notes:
+after module 3 people will expect to open colab -- head that off here
+
+you *can* hack streamlit into colab with a tunnel (localtunnel/ngrok), but it's slow, breaks often, and is sometimes blocked on campus networks -- not worth it for today
+
+---
+
 ## 1. Make a Streamlit account
 
 [share.streamlit.io](https://share.streamlit.io/) → **"Continue with GitHub"**
