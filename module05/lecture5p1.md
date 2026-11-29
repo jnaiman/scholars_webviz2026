@@ -133,8 +133,8 @@ optional! your site and app live on GitHub either way, so you can pick up exactl
 
 ## Where to learn more
 
-* Videos on our [MediaSpace Channel](COURSE_MEDIASPACE)
 * The [IS445 online materials](COURSE_IS445) -- a whole semester of Altair, Jekyll, Streamlit and more
+* Videos on our [MediaSpace Channel](COURSE_MEDIASPACE) -- these to be added soon!
 
 <br>
 
