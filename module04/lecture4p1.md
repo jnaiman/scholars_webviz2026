@@ -49,7 +49,7 @@ streamlit community cloud reads these from github and runs the app for you
 
 [share.streamlit.io](https://share.streamlit.io/) → **"Continue with GitHub"**
 
-<img src="images/streamlit_setup/continue_with_github.png" width="35%" style="border: 1px solid black;" alt="The Streamlit sign-in page with a 'Continue with GitHub' button.">
+<img src="images/streamlit_setup/continue_with_github.png" width="60%" style="border: 1px solid black;" alt="The Streamlit sign-in page with a 'Continue with GitHub' button.">
 
 notes:
 streamlit cloud reads your GitHub repositories to build apps, so we link the two accounts -- click "Authorize" when GitHub asks

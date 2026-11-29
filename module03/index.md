@@ -9,11 +9,6 @@ examples:
     title: Module 3 notebook (open in Google Colab)
     description: Make four interactive plots and save them as vega-lite JSON files for your website.
     link: module03/altair_to_json.ipynb
-  - filename: inclass
-    type: githubtree
-    title: "In-class files (live: updates every ~15 seconds during the workshop)"
-    description: The project page, plot JSONs and settings from the live demo. Refresh the page to see the latest.
-    link: module03/inclass
   - filename: jekyll_starter
     type: githubtree
     title: Jekyll starter files (project page + ready-made JSONs)
@@ -66,3 +61,12 @@ Prefer to preview your site on your own computer before uploading? See [Module 6
 3. <a href="https://jekyllrb.com/docs/step-by-step/01-setup/">Jekyll step-by-step tutorial</a> and <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll">GitHub Pages & Jekyll</a>
 4. <a href="https://www.markdownguide.org/cheat-sheet/">Markdown cheat sheet</a>
 5. IS445 materials this module is based on: <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week08/">Week 8 (Altair)</a>, <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week09/">Week 9 (Jekyll)</a> and the <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week09/jekyll_tour_notes.html">Jekyll template tour notes</a>
+
+
+<!--
+  - filename: inclass
+    type: githubtree
+    title: "In-class files (live: updates every ~15 seconds during the workshop)"
+    description: The project page, plot JSONs and settings from the live demo. Refresh the page to see the latest.
+    link: module03/inclass
+-->

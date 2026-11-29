@@ -4,11 +4,6 @@ icon: undraw_dashboard_p93p.svg
 visible: true
 notitle: true
 examples:
-  - filename: inclass
-    type: githubtree
-    title: "In-class files (live: updates every ~15 seconds during the workshop)"
-    description: The Streamlit app from the live demo. Refresh the page to see the latest.
-    link: module04/inclass
   - filename: streamlit_starter
     type: githubtree
     title: Streamlit starter app files
@@ -56,3 +51,12 @@ Prefer to run your app on your own computer while you work on it? See [Module 6]
 3. <a href="https://docs.streamlit.io/deploy/streamlit-community-cloud">Streamlit Community Cloud docs</a>, especially <a href="https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app">Deploy your app</a> and <a href="https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app">Manage your app</a>
 4. <a href="https://streamlit.io/gallery">Streamlit app gallery</a> -- find one you like and look at its code
 5. IS445 materials this module is based on: <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week10/">Week 10</a>, <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week11/">Week 11</a>, <a href="https://uiuc-ischool-dataviz.github.io/is445_bcu_fall2026/week12/">Week 12 (multi-page apps)</a>
+
+
+<!--
+  - filename: inclass
+    type: githubtree
+    title: "In-class files (live: updates every ~15 seconds during the workshop)"
+    description: The Streamlit app from the live demo. Refresh the page to see the latest.
+    link: module04/inclass
+-->
