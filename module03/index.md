@@ -9,6 +9,11 @@ examples:
     title: Module 3 notebook (open in Google Colab)
     description: Make four interactive plots and save them as vega-lite JSON files for your website.
     link: module03/altair_to_json.ipynb
+  - filename: inclass
+    type: githubtree
+    title: "In-class files (live: updates every ~15 seconds during the workshop)"
+    description: The project page, plot JSONs and settings from the live demo. Refresh the page to see the latest.
+    link: module03/inclass
   - filename: jekyll_starter
     type: githubtree
     title: Jekyll starter files (project page + ready-made JSONs)

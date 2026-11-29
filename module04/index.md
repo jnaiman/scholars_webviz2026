@@ -4,6 +4,11 @@ icon: undraw_dashboard_p93p.svg
 visible: true
 notitle: true
 examples:
+  - filename: inclass
+    type: githubtree
+    title: "In-class files (live: updates every ~15 seconds during the workshop)"
+    description: The Streamlit app from the live demo. Refresh the page to see the latest.
+    link: module04/inclass
   - filename: streamlit_starter
     type: githubtree
     title: Streamlit starter app files

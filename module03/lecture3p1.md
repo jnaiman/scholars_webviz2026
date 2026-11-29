@@ -17,6 +17,8 @@ date: 2026-12-05
 notes:
 in Module 2 we talked about how to design a good viz -- now let's build some that people can interact with on the web
 
+*we'll go over this all again "live" but just wanted to give a quick overview here first!*
+
 ---
 
 ## The plan for Module 3

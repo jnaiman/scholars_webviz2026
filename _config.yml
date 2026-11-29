@@ -76,6 +76,9 @@ exclude:
   # they are linked from the module pages through GitHub instead.
   - module03/jekyll_starter
   - module04/streamlit_starter
+  # Live in-class demo folders (filled by _tools/inclass_sync.sh) -- viewed on GitHub
+  - module03/inclass
+  - module04/inclass
   - "**/.ipynb_checkpoints"
 
 defaults:

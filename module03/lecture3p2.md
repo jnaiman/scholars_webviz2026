@@ -156,7 +156,11 @@ that's it! everything else is writing text around your plots
 
 Use **your own** JSONs from the notebook, or the ready-made ones.
 
+Following the live demo? [module03/inclass](COURSE_GITHUB/tree/main/module03/inclass) updates every ~15 seconds.
+
 notes:
+**start the sync first:** `bash _tools/inclass_sync.sh jekyll <demo site folder>`
+
 the ready-made JSONs are exactly what the notebook saves -- so if your notebook had trouble, you can still do this part
 
 ---

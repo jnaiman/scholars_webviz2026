@@ -165,7 +165,11 @@ with tab1:
 * a JSON plot from Module 3
 * a data table with a download button
 
+Following the live demo? [module04/inclass](COURSE_GITHUB/tree/main/module04/inclass) updates every ~15 seconds.
+
 notes:
+**start the sync first:** `bash _tools/inclass_sync.sh streamlit <demo app folder>`
+
 **open the file and walk through each numbered section**
 
 Lecture 4.3: getting it online
