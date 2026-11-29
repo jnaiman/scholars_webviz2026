@@ -13,10 +13,6 @@ examples:
     title: Test-your-setup notebook (open in Google Colab)
     description: Checks your packages, makes your first Altair plot, and saves it as a JSON file.
     link: module01/test_install.ipynb
-  - filename: test_install.ipynb
-    type: ipynb
-    title: Test-your-setup notebook (view on this site)
-    description: The same notebook, to read without running it.
   - filename: cv_template
     type: iodide
     title: Online CV (Jekyll) template

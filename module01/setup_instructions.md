@@ -170,6 +170,10 @@ In Module 4 we'll sign in to [Streamlit Community Cloud](https://share.streamlit
 <p>Your browser may be blocking the download. Look for a pop-up or "multiple downloads" icon in the address bar and click <b>Allow</b>. Chrome tends to work best with Colab.</p>
 </details>
 
+<details><summary><strong>Colab is down or won't load</strong></summary>
+<p>Backup copies of the workshop notebooks are in <a href="{{site.baseurl}}/module06/">Module 6</a>: you can read them in your browser while you wait. For Module 3 you can skip the notebook entirely and use the ready-made JSON files in the <a href="https://github.com/{{site.githuburlbase}}{{site.baseurl}}/tree/{{site.branch}}/module03/jekyll_starter">Jekyll starter folder</a>.</p>
+</details>
+
 <details><summary><strong>Colab: "ModuleNotFoundError"</strong></summary>
 <p>Add a cell at the top with <code>%pip install &lt;package&gt;</code> and run it first. Altair and pandas are already installed in Colab.</p>
 </details>

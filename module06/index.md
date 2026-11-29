@@ -19,24 +19,26 @@ examples:
     description: For people who prefer pip over conda.
     link: module06/env_files/requirements.txt
   - filename: test_install.ipynb
-    type: githubraw
-    title: Test-your-setup notebook (download)
-    description: The Module 1 test notebook -- open it with jupyter lab to check your local install.
+    type: ipynb
+    title: "Backup: Module 1 test-your-setup notebook (view on this site)"
+    description: Read the notebook in your browser if Google Colab is down. The "download" link saves it to open with jupyter lab.
     link: module01/test_install.ipynb
   - filename: altair_to_json.ipynb
-    type: githubraw
-    title: Module 3 notebook (download)
-    description: Make the Module 3 plots locally; the JSON files are saved next to the notebook.
+    type: ipynb
+    title: "Backup: Module 3 notebook, Altair plots to JSON (view on this site)"
+    description: Read the notebook in your browser if Google Colab is down. Run it locally with jupyter lab, and the JSON files are saved next to it.
     link: module03/altair_to_json.ipynb
 ---
 
 # Installing Everything Locally (Optional)
 
-**This module is optional, for after the workshop.** Everything in Modules 1-5 works in your web browser. Here we install the same tools on your own computer, so you can preview your website and Streamlit app locally and only push changes online when you're happy with them:
+**The installs in this module are optional, for after the workshop.** Everything in Modules 1-5 works in your web browser. Here we install the same tools on your own computer, so you can preview your website and Streamlit app locally and only push changes online when you're happy with them:
 
 * **Python** with Altair, pandas, JupyterLab and Streamlit (via Miniconda) -- instead of Google Colab,
 * **git** -- instead of uploading files on github.com, and
 * **Ruby & Jekyll** -- to preview your github.io site with `bundle exec jekyll serve`.
+
+**Backup copies of the workshop notebooks** are also here (see Resource Links below), in case Google Colab is down: you can read each notebook in your browser and copy its code, or download it and run it with `jupyter lab` once Python is installed. If Colab is down during the workshop, the ready-made JSON files in the [Jekyll starter folder](https://github.com/{{site.githuburlbase}}{{site.baseurl}}/tree/{{site.branch}}/module03/jekyll_starter) let you keep going with Lecture 3.2 without running any code.
 
 [Lecture 6.1](lecture6p1.html) covers installing; [Lecture 6.2](lecture6p2.html) covers working on the site and app you already made. The [Installing Everything Locally](installation_instructions.html) page has every step plus troubleshooting.
 

@@ -58,7 +58,9 @@ layout: default
             <div class="media-content">
                 <p>
                   {% if example.type == "ipynb" %}
-                     <a href="../nbv.html?notebook_name={{page.dir | append: example.filename | relative_url | url_encode }}">{{example.title}}</a> - (<a href="{{page.dir | append: example.filename | relative_url }}">download</a>)
+                     {% comment %} `link:` = path in this repo, for a notebook kept in another module's folder {% endcomment %}
+                     {% if example.link %}{% assign nbpath = "/" | append: example.link %}{% else %}{% assign nbpath = page.dir | append: example.filename %}{% endif %}
+                     <a href="../nbv.html?notebook_name={{ nbpath | relative_url | url_encode }}">{{example.title}}</a> - (<a href="{{ nbpath | relative_url }}">download</a>)
 		          {% elsif example.type == "iodide" %}
                      <a href="{{example.link }}">{{example.title}}</a>		    
                   {% elsif example.type == "webpage" %}

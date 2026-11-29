@@ -4,14 +4,10 @@ icon: undraw_static-website_x3tn.svg
 visible: true
 notitle: true
 examples:
-  - filename: altair_to_json.ipynb
-    type: ipynb
-    title: Module 3 notebook (view on this site)
-    description: Make four interactive plots and save them as vega-lite JSON files for your website.
   - filename: colab_altair
     type: colab
     title: Module 3 notebook (open in Google Colab)
-    description: The same notebook, ready to run in your browser.
+    description: Make four interactive plots and save them as vega-lite JSON files for your website.
     link: module03/altair_to_json.ipynb
   - filename: jekyll_starter
     type: githubtree
@@ -44,7 +40,7 @@ data:
 
 In this module we make interactive plots in Python with [Altair](https://altair-viz.github.io/), save them as [vega-lite](https://vega.github.io/vega-lite/) `.json` files, and show them on a project page of the github.io site we set up in Module 1.
 
-In Colab, download your `.json` files with the zip cell in section 6 of the notebook (or the 📁 folder icon → ⋮ → **Download**) and unzip them -- Colab deletes them when you close it. Want to plot **your own data**? Section 8 of the notebook shows how to read a CSV from a URL (GitHub or a published Google Sheet), an uploaded file, or your Google Drive.
+In Colab, download your `.json` files with the zip cell in section 6 of the notebook (or the 📁 folder icon → ⋮ → **Download**) and unzip them -- Colab deletes them when you close it. (Colab down? The notebook's backup copy is in [Module 6]({{site.baseurl}}/module06/), and the starter folder's ready-made JSON files work without running any code.) Want to plot **your own data**? Section 8 of the notebook shows how to read a CSV from a URL (GitHub or a published Google Sheet), an uploaded file, or your Google Drive.
 
 To get the plots onto your site, upload the `.json` files to `my_assets/json/` and the project page to `projects/` with **Add file → Upload files** on github.com. Your own JSONs from the notebook work, and so do the ready-made files in the [Jekyll starter folder](https://github.com/{{site.githuburlbase}}{{site.baseurl}}/tree/{{site.branch}}/module03/jekyll_starter).
 
