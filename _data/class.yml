@@ -10,7 +10,7 @@
 #
 #   * regular pages (index.md, syllabus.md, module*/index.md, _includes, _layouts):
 #     Liquid works, so read them directly --
-#       {{ site.data.class.course.semester }}
+#       {{ site.data.class.course.name }}
 #       {% assign ms = site.data.class.urls | where: "id", "mediaspace" | first %}
 #       {{ ms.url }}
 #     NOTE: Liquid does NOT work inside a page's front matter (e.g. the
@@ -26,7 +26,7 @@
 #     Liquid does NOT work there (reveal.js gets the raw markdown), so use the
 #     ALL-CAPS placeholders that _layouts/lecture.html substitutes --
 #       COURSE_WEBPAGE  COURSE_GITHUB  COURSE_NAME  COURSE_NUMBER
-#       COURSE_SEMESTER COURSE_MEDIASPACE  COURSE_IS445
+#       COURSE_MEDIASPACE  COURSE_IS445
 #       COURSE_COLAB     (= Colab URL prefix, append a repo path:
 #                         COURSE_COLAB/module03/altair_to_json.ipynb)
 #       COURSE_RAW       (= raw.githubusercontent.com prefix, append a repo path)
@@ -49,10 +49,6 @@ tas: []
 course:
   name: Bolashak Scholars Web Viz Workshop
   number: WebViz 2026
-  semester: Fall 2026
-  location: Room TBD   # TODO Fall 2026: confirm room
-  time: TBD            # TODO Fall 2026: confirm workshop date/time
-  credit_hours: N/A
 
 # Semester links.  `id` is how templates and slide placeholders find an entry.
 # The course webpage and GitHub repo are NOT listed here -- they are derived
@@ -62,7 +58,7 @@ urls:
     id: mediaspace
     name: MediaSpace Channel
     # TODO Fall 2026: this is the PowerBI workshop's channel -- make a Web Viz channel and paste it here
-    url: https://mediaspace.illinois.edu/channel/Bolashak%2BScholars%2BPowerBI%2BWorkshop%2B2025/394597573
+    url: TBD
   -
     id: is445
     name: IS445 Online Materials

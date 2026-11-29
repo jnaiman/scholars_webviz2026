@@ -83,30 +83,29 @@ Colab runs on a temporary computer in the cloud, so files work a little differen
 
 We'll use the **[online CV template]({{ cv.url }})**, a Jekyll site with an About page, a Projects page, and support for interactive vega-lite/Altair plots built in. Its [README]({{ cv.url }}#readme) has more detail on every file.
 
-### 4.1 Create your github.io repository
+### 4.1 Make your copy of the template
 
-1. On GitHub, click **+** (top right) → **New repository**.
-2. Name it **exactly** `<your-username>.github.io` (e.g. `jnaiman.github.io`). Any other name won't work as your main site -- watch for typos and capital letters.
-3. Make it **Public**, tick **"Add a README file"**, and click **Create repository**.
+1. Go to the [template's GitHub page]({{ cv.url }}) and click the green **Use this template** button → **Create a new repository**. (Or go straight to [the "create a new repository" form]({{ cv.url }}/generate).)
+2. **Owner:** you. **Repository name:** **exactly** `<your-username>.github.io` (e.g. `jnaiman.github.io`). Any other name won't work as your main site -- watch for typos and capital letters.
+3. Make it **Public**, leave "Include all branches" unticked, and click **Create repository**.
 
-### 4.2 Download the template
+You now have your own copy of every template file, at the top level of your repository.
 
-[⬇️ Download the template as a zip file]({{ cv.url }}/archive/refs/heads/main.zip) and unzip it. You get a folder called `online_cv_public_fa2026-main`. You'll copy **everything inside** that folder (not the folder itself) into your repository.
+<details><summary><strong>Backup: upload the template by hand</strong> (if "Use this template" doesn't work for you)</summary>
+<ol>
+<li>On GitHub, click <b>+</b> (top right) → <b>New repository</b>, name it exactly <code>&lt;your-username&gt;.github.io</code>, make it <b>Public</b>, tick <b>"Add a README file"</b>, and click <b>Create repository</b>.</li>
+<li><a href="{{ cv.url }}/archive/refs/heads/main.zip">⬇️ Download the template as a zip file</a> and unzip it. You get a folder called <code>online_cv_public_fa2026-main</code>.</li>
+<li>On your repository's page click <b>Add file → Upload files</b> and drag in the files and folders from <b>inside</b> that folder (not the folder itself). GitHub only accepts <b>100 files per upload</b>, so do it in <b>two batches</b>: first the folders whose names start with <code>_</code>, <b>Commit changes</b>; then everything else, <b>Commit changes</b> again. (Hidden files like <code>.gitignore</code> may not upload -- that's fine.)</li>
+</ol>
+</details>
 
-### 4.3 Upload the files in the browser
-
-1. On your repository's GitHub page click **Add file → Upload files**.
-2. Drag in the files and folders from **inside** `online_cv_public_fa2026-main`. GitHub only accepts **100 files per upload** and the template has a few more than that, so do it in **two batches**: first the folders whose names start with `_`, click **Commit changes**; then everything else, **Commit changes** again.
-
-> If your computer hides files that start with a `.` (like `.gitignore`), that's fine -- the site works without them.
-
-### 4.4 Turn on GitHub Pages and check the build
+### 4.2 Turn on GitHub Pages and check the build
 
 1. In your repository go to **Settings → Pages**. Under "Build and deployment" set **Source: Deploy from a branch**, **Branch: `main`**, folder **`/ (root)`**, and **Save**.
 2. Click the **Actions** tab. A yellow circle means the site is building; it turns green after a minute or two (red means an error -- see [Troubleshooting](#troubleshooting)).
 3. Go to `https://<your-username>.github.io`. You should see the template's About page with a corgi. (A 404 page right after a change usually just means "wait another minute".)
 
-### 4.5 Make it yours (a first edit)
+### 4.3 Make it yours (a first edit)
 
 On GitHub, click `_config.yml` and then the ✏️ pencil icon. In "PART 1" change:
 
@@ -120,10 +119,10 @@ Click **Commit changes**, watch the Actions tab, then refresh your site.
 
 ### Option: host the template in a different repository
 
-Already using your `<your-username>.github.io` for something else, or want to keep this separate? Put the template in **any** public repository (say `webviz_portfolio`), then:
+Already using your `<your-username>.github.io` for something else, or want to keep this separate? Make your copy of the template with **any** name (say `webviz_portfolio`), then:
 
 1. In `_config.yml` set `baseurl: "/webviz_portfolio"` (a slash plus your repository's name).
-2. Turn on Pages as in 4.4.
+2. Turn on Pages as in 4.2.
 
 Your site will be at `https://<your-username>.github.io/webviz_portfolio`.
 
@@ -142,7 +141,7 @@ In Module 4 we'll sign in to [Streamlit Community Cloud](https://share.streamlit
 <li>Wait 1-2 minutes and refresh -- check the <b>Actions</b> tab for the yellow/green circle.</li>
 <li>Check <b>Settings → Pages</b> is set to "Deploy from a branch", <code>main</code>, <code>/ (root)</code>.</li>
 <li>Check the repository name is exactly <code>&lt;your-username&gt;.github.io</code>, all lowercase.</li>
-<li>Check the files are at the <b>top level</b> of the repository (you should see <code>_config.yml</code> on the repository's front page), not inside an <code>online_cv_public_fa2026-main</code> folder.</li>
+<li>Check the files are at the <b>top level</b> of the repository (you should see <code>_config.yml</code> on the repository's front page). If you uploaded by hand, make sure they aren't inside an <code>online_cv_public_fa2026-main</code> folder.</li>
 <li>Hard-refresh your browser (<code>Cmd+Shift+R</code> / <code>Ctrl+Shift+R</code>).</li>
 </ul>
 </details>

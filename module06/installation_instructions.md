@@ -159,10 +159,9 @@ cd <your-username>.github.io
 
 <details><summary><strong>Starting from scratch instead?</strong></summary>
 <ol>
-<li>On GitHub, click <b>+</b> → <b>New repository</b>, name it exactly <code>&lt;your-username&gt;.github.io</code>, make it <b>Public</b>, leave it empty, and click <b>Create repository</b>.</li>
-<li><code>git clone https://github.com/&lt;your-username&gt;/&lt;your-username&gt;.github.io.git</code></li>
-<li><a href="{{ cv.url }}/archive/refs/heads/main.zip">Download the template zip</a>, unzip it, and copy <b>everything inside</b> <code>online_cv_public_fa2026-main</code> (not the folder itself) into the cloned folder.</li>
-<li>After 5.3 below, turn on GitHub Pages: <b>Settings → Pages</b> → "Deploy from a branch", <code>main</code>, <code>/ (root)</code> → <b>Save</b>.</li>
+<li>On the <a href="{{ cv.url }}">template's GitHub page</a> click <b>Use this template</b> → <b>Create a new repository</b>, name it exactly <code>&lt;your-username&gt;.github.io</code>, make it <b>Public</b>, and click <b>Create repository</b>.</li>
+<li>Turn on GitHub Pages: <b>Settings → Pages</b> → "Deploy from a branch", <code>main</code>, <code>/ (root)</code> → <b>Save</b>.</li>
+<li>Clone it as above.</li>
 </ol>
 </details>
 

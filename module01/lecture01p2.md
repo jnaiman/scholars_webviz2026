@@ -44,48 +44,27 @@ the screenshot says IS445 -- this is the same template that course uses
 
 ---
 
-## 1. Create the repository
+## 1. Make your copy of the template
 
-1. GitHub → **+** → **New repository**
-2. Name: **`<your-username>.github.io`**
-3. **Public**
-4. Tick **"Add a README file"**
-5. **Create repository**
+[Open the template](CV_TEMPLATE) → **Use this template** → **Create a new repository**
+
+* **Owner:** you
+* **Repository name:** **`<your-username>.github.io`**
+* **Public**
+* **Create repository**
+
+<img src="images/jekyll_setup/usetemplate2.png" width="80%" style="border: 1px solid black;" alt="The online_cv_public_fa2026 repository page on GitHub, marked 'Public template', with the green 'Use this template' button's menu open and its 'Create a new repository' option highlighted with a red box.">
 
 notes:
-**demo this live**
+**demo this live** -- or go straight to the form: CV_TEMPLATE/generate
 
-the README just makes the repository non-empty, so the "Upload files" button shows up
+the name is the one thing to get exactly right: your username + .github.io, all lowercase
+
+leave "Include all branches" unticked
 
 ---
 
-## 2. Download the template
-
-[⬇️ Download the template zip](CV_TEMPLATE_ZIP), then unzip it.
-
-You'll copy **everything inside** `online_cv_public_fa2026-main` (not the folder itself) into your repository.
-
-notes:
-the most common mistake: uploading the whole folder, so your site lives at github.io/online_cv_public_fa2026-main -- we want the files at the top level
-
----
-
-## 3. Upload in the browser
-
-**Add file → Upload files**, drag in the contents of the template folder.
-
-GitHub accepts **100 files per upload**, so do **two batches**:
-1. the folders starting with `_` → **Commit changes**
-2. everything else → **Commit changes**
-
-notes:
-**demo this live** -- the "_" folders first is just a convenient way to split it in two
-
-hidden files like .gitignore may not upload -- that's fine
-
----
-
-## 4. Turn on GitHub Pages
+## 2. Turn on GitHub Pages
 
 **Settings → Pages** → "Deploy from a branch", `main`, `/ (root)` → **Save**
 
@@ -100,7 +79,7 @@ then go to https://<you>.github.io -- you should see the corgi!
 
 ---
 
-## 5. Make it yours
+## 3. Make it yours
 
 On GitHub, click `_config.yml` → ✏️ and edit "PART 1" at the top:
 
@@ -120,6 +99,12 @@ more on all the template's files in Module 3 (and in the template's README)
 
 ---
 
+notes:
+
+**typically stop here**
+
+---
+
 ## Bigger edits: github.dev
 
 On your repository's page, press the **`.`** key → [github.dev](https://github.dev) opens: a full editor (VS Code) in your browser.
@@ -133,15 +118,29 @@ nice when you're changing more than one file at a time -- github.dev can't build
 
 ## Option: a different repository
 
-Already using `<you>.github.io`? Put the template in **any** public repo (e.g. `webviz_portfolio`):
+Already using `<you>.github.io`? Name your copy of the template **anything** (e.g. `webviz_portfolio`):
 
 1. `_config.yml`: `baseurl: "/webviz_portfolio"`
-2. Turn on Pages (same as step 4)
+2. Turn on Pages (same as step 2)
 
 Site: `https://<you>.github.io/webviz_portfolio`
 
 notes:
 this is also how this workshop's own site works -- baseurl is the repo name
+
+---
+
+## Backup: upload the template by hand
+
+If **Use this template** doesn't work for you:
+
+1. **New repository** → `<your-username>.github.io`, **Public**, tick **"Add a README file"**
+2. [⬇️ Download the template zip](CV_TEMPLATE_ZIP) and unzip it
+3. **Add file → Upload files** → everything **inside** `online_cv_public_fa2026-main` (not the folder itself), in **two batches** (100 files max each): the `_` folders, then everything else
+4. Turn on Pages (step 2)
+
+notes:
+most common mistake: uploading the whole folder, so the site lives at github.io/online_cv_public_fa2026-main
 
 ---
 

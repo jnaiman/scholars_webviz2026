@@ -6,7 +6,7 @@ Items that need a decision, a login, or a check in a live account. (This file is
 
 | # | Where | Description | Suggested fix | Status |
 |---|---|---|---|---|
-| 1 | `_data/class.yml` → `course.time`, `course.location` | Date/time and room are `TBD`. | Fill in. |  |
+| 1 | `_data/class.yml` → `course.time`, `course.location` | Removed (along with `semester` and `credit_hours`) -- not shown anywhere on the site now. | Done. |  |
 | 2 | `_data/class.yml` → `urls` → `mediaspace` | Still points at the **PowerBI** workshop's MediaSpace channel (linked from the syllabus info box and Lecture 5.1). | Make a Web Viz channel and paste its URL, or remove the entry. |  |
 | 3 | `_data/class.yml` → `urls` → `streamlit_template` | Participants fork `jnaiman/is445_streamlit_demo` in Lecture 4.1. Its app text says "IS445" and shows that repo's URLs. | Optional: make a workshop repo (e.g. `scholars_webviz_streamlit`) and change this one URL. Uploading `module04/streamlit_starter` there would also work. |  |
 | 4 | Workshop length | The workshop is browser only now, so Module 1 setup is accounts + Colab + uploading the template. Modules 1-3 (website) and Module 4 (Streamlit) are separate tools, so Module 4 can be dropped if time runs short. | Decide in advance where to cut if needed. |  |

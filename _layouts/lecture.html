@@ -36,7 +36,7 @@
           <section class="titleslide">
               <h1>{{page.title}}</h1>
               <h2>{{site.data.class.instructor.name}}</h2>
-              <h2>{{site.data.class.course.name}} - {{site.data.class.course.semester}}</h2>
+              <h2>{{site.data.class.course.name}}</h2>
           </section>
 {%- comment -%}
   Liquid is not rendered inside the slide markdown, so semester-specific values
@@ -77,7 +77,6 @@
        | replace: "COURSE_GITHUB", course_github
        | replace: "COURSE_MEDIASPACE", mediaspace.url
        | replace: "COURSE_IS445", is445.url
-       | replace: "COURSE_SEMESTER", co.semester
        | replace: "COURSE_NUMBER", co.number
        | replace: "COURSE_NAME", co.name %}
   {{ processed }}
