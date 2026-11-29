@@ -248,12 +248,46 @@ notes:
 
 ---
 
+## Download your JSON files
+
+Colab files **disappear** when you close the notebook, so download them right away:
+
+* **All at once:** run the zip cell in section 6 → `my_json_files.zip` → **unzip** it
+* **One at a time:** 📁 folder icon → `my_json_files` → hover → **⋮** → **Download**
+
+notes:
+if the zip download doesn't start, look for a "pop-up / multiple downloads blocked" icon in the address bar and click Allow
+
+unzip = double-click on a Mac, right click → Extract All on Windows -- we upload the .json files themselves, not the zip
+
+---
+
+## Using your own data
+
+Section 8 of the notebook -- pick one:
+
+| | How | Good for |
+|---|---|---|
+| **A. URL** | CSV on GitHub (**Raw** link) or a Google Sheet (**File → Share → Publish to web → CSV**) | Easiest; works anywhere |
+| **B. Upload** | `files.upload()` or drag into the 📁 sidebar | Quick one-offs (gone next session) |
+| **C. Google Drive** | `drive.mount(...)` | Files you'll reuse |
+
+Then `pd.read_csv(...)` → swap in your column names.
+
+notes:
+privacy reminder: alt.Chart(df) saves the data INSIDE the json, and your site is public -- only use shareable data, and only the columns you plot
+
+more than 5000 rows → MaxRowsError: aggregate first, or pass the URL straight to alt.Chart(url)
+
+---
+
 ## Try it yourself
 
 Change something and re-save:
 * a different column, mark, or title
 * a color scheme: `scale=alt.Scale(scheme="viridis")`
 * steal from the [Altair gallery](https://altair-viz.github.io/gallery/index.html) -- every example ends with a `chart` you can `.save()`
+* plot **your own data** (section 8)
 
 notes:
 remember the Module 2 advice -- what's the point of your plot? who is it for?

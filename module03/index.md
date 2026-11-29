@@ -44,6 +44,8 @@ data:
 
 In this module we make interactive plots in Python with [Altair](https://altair-viz.github.io/), save them as [vega-lite](https://vega.github.io/vega-lite/) `.json` files, and show them on a project page of the github.io site we set up in Module 1.
 
+In Colab, download your `.json` files with the zip cell in section 6 of the notebook (or the 📁 folder icon → ⋮ → **Download**) and unzip them -- Colab deletes them when you close it. Want to plot **your own data**? Section 8 of the notebook shows how to read a CSV from a URL (GitHub or a published Google Sheet), an uploaded file, or your Google Drive.
+
 To get the plots onto your site, upload the `.json` files to `my_assets/json/` and the project page to `projects/` with **Add file → Upload files** on github.com. Your own JSONs from the notebook work, and so do the ready-made files in the [Jekyll starter folder](https://github.com/{{site.githuburlbase}}{{site.baseurl}}/tree/{{site.branch}}/module03/jekyll_starter).
 
 Each plot is one line on a project page (and the page needs the `custom_js` lines in its front matter -- see [Lecture 3.2](lecture3p2.html)):

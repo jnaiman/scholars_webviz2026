@@ -87,6 +87,23 @@ some university Google accounts have Colab turned off -- a personal gmail accoun
 
 ---
 
+## Using your @illinois.edu account?
+
+Turn on Google for your Illinois account **once**:
+
+1. [Illinois Cloud Dashboard](https://cloud-dashboard.illinois.edu/cbdash/) → **Urbana-Champaign** → log in with your NetID
+2. **Google Apps @ Illinois** → set up / activate (make a Google password if it asks)
+3. Wait a few minutes, then sign in to Colab as `<netid>@illinois.edu`
+
+Signed in to a personal Google account? Picture (top right) → **Add another account**, or use a private window.
+
+notes:
+details + troubleshooting on the Setup Instructions page
+
+if it's being difficult, just use a personal gmail account today -- nothing in the workshop depends on which account you use
+
+---
+
 ## Step 3: Test it
 
 Open the [test notebook in Colab](COURSE_COLAB/module01/test_install.ipynb) → **Runtime → Run all**
@@ -108,11 +125,16 @@ we'll use that json file idea in Module 3 -- it's how plots get onto websites
 
 ## Colab tips
 
-* Files you make **disappear** when you close Colab → download them (📁 folder icon on the left → right click → Download)
-* Want to keep your notebook? **File → Save a copy in Drive**
+* Keep your notebook: **File → Save a copy in Drive**
+* **Download** a file you made: 📁 folder icon on the left → hover → **⋮** → **Download**
+* **Upload** your own data: drag a `.csv` into the 📁 sidebar → `pd.read_csv("your_file.csv")`
+* Files (made *or* uploaded) **disappear** when the session ends!
+
+<img src="images/collab/savingchart.png" width="80%" style="border: 1px solid black;" alt="Google Colab with the Files sidebar open: a myspec.json file with its three-dot menu highlighted, next to notebook cells that make an Altair scatter plot of car horsepower vs. miles per gallon and save it with myChart.save('myspec.json').">
+
 
 notes:
-we'll make a handful of .json files in Module 3 -- the Module 3 notebook has a cell that zips them all up and downloads them for you
+we'll make a handful of .json files in Module 3 -- the Module 3 notebook has a cell that zips them all up and downloads them for you, and a section on using your own data
 
 ---
 

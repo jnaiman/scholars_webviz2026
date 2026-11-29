@@ -21,6 +21,8 @@ Items that need a decision, a login, or a check in a live account. (This file is
 | 8 | Module 6 install page, Step 3 | Ruby advice is "3.3 or 3.4" (the template README says Ruby 4.0 also works; the PrairieLearn lab says avoid 4.0). Confirm which you want to recommend. |  |
 | 9 | Colab | Colab's current Altair version wasn't checked. If Colab still ships Altair 5, the test notebook prints the upgrade command (`%pip install -U "altair>=6"`). The Module 3 notebook's code also runs on Altair 5, but its JSONs would then be vega-lite 5. Run both notebooks in Colab once. |  |
 | 10 | Whole site after the first push | Open each module page, each slide deck, the notebook viewer links, the Colab links and `module03/any_site_starter/plot_page.html` on the live site. |  |
+| 11 | Setup page → "use your @illinois.edu account" (also Lecture 1.0) | The Cloud Dashboard steps were written without logging in (the dashboard only shows a campus picker until you log in, and I couldn't find the official help article). Check the button names, whether it asks for a separate Google password, how long activation takes, and whether Colab is on for Illinois accounts. Fix the wording in `module01/setup_instructions.md` and `module01/lecture01p0.md` to match. |  |
+| 12 | Module 3 notebook, section 8, Options B & C | `files.upload()` and `drive.mount()` only run in Colab, so they weren't tested (both are off by default so "Run all" doesn't stop). Turn each on in Colab once and check it works. |  |
 
 ## Tested before the first commit
 

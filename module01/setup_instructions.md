@@ -44,9 +44,20 @@ Sign up for a free account at [github.com/signup](https://github.com/signup).
 
 ## Step 2: Make sure you can use Google Colab
 
-[Google Colab](https://colab.research.google.com/) runs Jupyter notebooks in your browser, for free, with Altair and pandas already installed. Any Google account works. Go to [colab.research.google.com](https://colab.research.google.com/) and sign in.
+[Google Colab](https://colab.research.google.com/) runs Jupyter notebooks in your browser, for free, with Altair and pandas already installed. Any Google account works: a personal Gmail account, or your university account. Go to [colab.research.google.com](https://colab.research.google.com/) and sign in.
 
-> Some university Google accounts have Colab turned off. If yours does, a personal Gmail account always works.
+### Option: use your @illinois.edu account
+
+University of Illinois accounts come with Google services (called "Google Apps @ Illinois"), but you have to **turn them on once** before you can sign in to Google with your `@illinois.edu` address:
+
+1. Go to the **[Illinois Cloud Dashboard](https://cloud-dashboard.illinois.edu/cbdash/)**, choose **Urbana-Champaign**, click **Select**, and log in with your NetID and password.
+2. Find the **Google Apps @ Illinois** section and follow the steps to set up (activate) your account. If it asks you to create a password for Google, make one and remember it. It may be different from your NetID password.
+3. Give it a few minutes to take effect.
+4. Go to [colab.research.google.com](https://colab.research.google.com/), click **Sign in**, and enter `<your-netid>@illinois.edu`. If you're sent to the Illinois login page, log in with your NetID there.
+
+**Already signed in to a personal Google account?** Click your picture (top right) → **Add another account** (or **Switch account**), or use a private/incognito browser window, so Colab and Drive use your Illinois account. Check which account Colab is using by clicking the picture at the top right.
+
+> Some university Google accounts have Colab turned off. If you get an error about access, or the dashboard doesn't show Google for you, a personal Gmail account always works. Illinois users can get help from the [Technology Services Help Desk](https://help.uillinois.edu/).
 
 ---
 
@@ -58,7 +69,13 @@ Sign up for a free account at [github.com/signup](https://github.com/signup).
 
 If you see the plot, you're done with Python setup.
 
-> Colab notebooks are temporary. To keep your work, use **File → Save a copy in Drive**. Files you create (like the JSONs) disappear when the session ends, so download them as you go.
+### Colab basics: getting files in and out
+
+Colab runs on a temporary computer in the cloud, so files work a little differently than on your own computer:
+
+* **Keep your notebook:** **File → Save a copy in Drive**. Otherwise your changes are lost when you close the tab.
+* **Download a file you made** (like `my_first_chart.json`): click the **📁 folder icon** in the left sidebar (click ↻ to refresh if it's empty), hover over the file → **⋮** → **Download**. Files you make **disappear when the session ends**, so download them as you go. (The Module 3 notebook has a cell that zips and downloads all your plot files at once.)
+* **Use your own data:** drag a `.csv` file into the 📁 sidebar and read it with `pd.read_csv("your_file.csv")`. You can also read it from a URL or from your Google Drive. Section 8 of the [Module 3 notebook]({{ colab }}/module03/altair_to_json.ipynb) walks through all three options. Uploaded files also disappear when the session ends.
 
 ---
 
@@ -140,6 +157,18 @@ In Module 4 we'll sign in to [Streamlit Community Cloud](https://share.streamlit
 
 <details><summary><strong>"Upload files" only takes some of my files</strong></summary>
 <p>GitHub accepts at most 100 files per upload. Upload in smaller batches (e.g. one or two folders at a time), clicking <b>Commit changes</b> after each.</p>
+</details>
+
+<details><summary><strong>Colab: I can't sign in with my @illinois.edu account</strong></summary>
+<p>Make sure you've turned on Google Apps @ Illinois in the <a href="https://cloud-dashboard.illinois.edu/cbdash/">Cloud Dashboard</a> (see <a href="#option-use-your-illinoisedu-account">above</a>) and waited a few minutes. If you're signed in to another Google account, use <b>Add another account</b> or a private/incognito window. If Colab still says you don't have access, use a personal Gmail account for the workshop.</p>
+</details>
+
+<details><summary><strong>Colab: the file I made / uploaded is gone</strong></summary>
+<p>Colab deletes files when the session ends (after closing the tab or being idle for a while). Re-run the notebook to make them again, and download files as soon as you make them. For data you'll use repeatedly, keep it in Google Drive or at a URL (see section 8 of the Module 3 notebook).</p>
+</details>
+
+<details><summary><strong>Colab: clicking "Download" does nothing</strong></summary>
+<p>Your browser may be blocking the download. Look for a pop-up or "multiple downloads" icon in the address bar and click <b>Allow</b>. Chrome tends to work best with Colab.</p>
 </details>
 
 <details><summary><strong>Colab: "ModuleNotFoundError"</strong></summary>

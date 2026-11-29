@@ -205,11 +205,20 @@ md("""## 6. Get your JSON files
 Here's everything we saved:"""),
 code("""for f in sorted(os.listdir(OUT)):
     print(f"{f:28s} {os.path.getsize(os.path.join(OUT, f)) / 1024:7.1f} KB")"""),
-md("""* **Colab:** run the next cell to download them all as one zip file (or use the folder icon in the
-  left sidebar and right click → Download on each file).  Unzip it, then upload the `.json` files to
-  `my_assets/json/` in your github.io repository.
-* **On your own computer (Module 6):** the files are in the `my_json_files` folder next to this notebook.
-  Copy them into `my_assets/json/` in your github.io folder."""),
+md("""### Download them (Colab)
+
+Colab's files live on a temporary computer in the cloud and **disappear when you close the notebook**, so
+download them now.  Two ways:
+
+* **All at once:** run the next cell.  It zips the `my_json_files` folder and your browser downloads
+  `my_json_files.zip` (if nothing happens, check for a "multiple downloads" or pop-up warning in your
+  browser's address bar and click "Allow").  Then **unzip** it: double-click it on a Mac, or right click →
+  "Extract All" on Windows.
+* **One at a time:** click the **📁 folder icon** in Colab's left sidebar, open `my_json_files` (click ↻ to
+  refresh if it looks empty), then hover over a file → **⋮** → **Download**.
+
+*On your own computer (Module 6)?* The files are already in the `my_json_files` folder next to this
+notebook -- copy them into `my_assets/json/` in your github.io folder and skip to Lecture 3.2."""),
 code("""import sys
 if "google.colab" in sys.modules:
     import shutil
@@ -219,17 +228,114 @@ if "google.colab" in sys.modules:
 else:
     print("Not in Colab -- your files are in:", os.path.abspath(OUT))"""),
 
+md("""### Upload them to your github.io site
+
+1. Go to your `<your-username>.github.io` repository on github.com.
+2. Click into the **`my_assets`** folder, then the **`json`** folder.
+3. Click **Add file → Upload files**, drag in your `.json` files (the files themselves, not the zip or the
+   `my_json_files` folder), and click **Commit changes**.
+4. Uploading a file with the **same name** as one already there replaces it -- so to update a plot, re-run
+   its cells here, download it again, and re-upload it.
+
+Lecture 3.2 shows how to put them on a page (one `<vegachart>` line per plot)."""),
+
 md("""## 7. Bonus: a stand-alone web page for any plot
 
 Altair can also save a plot as a complete **`.html`** web page.  Double-click it to open it in a browser, or
 upload it to *any* GitHub Pages repository (no Jekyll template needed) and link to it."""),
 code("""scatter.save(f"{OUT}/mobility_scatter.html")
 print("open", os.path.abspath(f"{OUT}/mobility_scatter.html"), "in your browser")"""),
+md("""(In Colab: download it from the 📁 folder icon → `my_json_files` → ⋮ → **Download**, or re-run the zip cell in
+section 6.)"""),
+
+md("""## 8. Use your own data
+
+Everything above works with **any** table of data.  First get it into a pandas DataFrame -- pick **one** of the
+options below -- then reuse any plot from this notebook, changing the column names.
+
+> ⚠️ **Your website is public.** When you give Altair a DataFrame, the data is saved **inside** the `.json` file,
+> so anyone can read it.  Only use data you're allowed to share, and only the columns you plot.
+
+**Option A: a URL (easiest, and works the same in Colab and on your computer).**  Any CSV that's online:
+
+* **Put the CSV on GitHub:** in any public repository (even your github.io one -- e.g. a `my_assets/data`
+  folder), **Add file → Upload files**.  Then click the file and the **Raw** button, and copy that address
+  (it starts with `https://raw.githubusercontent.com/...`).
+* **A Google Sheet:** **File → Share → Publish to web**, choose the sheet and **Comma-separated values (.csv)**,
+  click **Publish**, and copy the link.
+
+Bonus: you can pass the URL straight to `alt.Chart(url)` like Plot 1, so the data stays at the URL instead of
+inside your `.json` (and the 5,000-row limit below doesn't apply)."""),
+code("""# Option A: paste your URL between the quotes, then run this cell
+my_url = ""
+
+if my_url:
+    my_df = pd.read_csv(my_url)
+    print(my_df.shape[0], "rows; columns:", list(my_df.columns))
+else:
+    print("No URL yet -- paste one into my_url above (or use Option B or C)")"""),
+md("""**Option B: upload a file from your computer (Colab).**  Run the next cell, click **Choose Files**, and pick
+your `.csv` (or `.xlsx`) file.  Or drag the file into the 📁 folder sidebar and use
+`pd.read_csv("your_file.csv")`.
+
+Uploaded files are deleted when the Colab session ends, so you'll need to upload again next time.  (On your
+own computer, put the file next to this notebook and use `pd.read_csv("your_file.csv")`.)
+
+This cell is switched off so that "Run all" doesn't stop and wait for you -- change `False` to `True` to use it."""),
+code("""USE_UPLOAD = False   # change to True, then run this cell
+
+if USE_UPLOAD:
+    from google.colab import files
+    uploaded = files.upload()               # click "Choose Files"
+    name = next(iter(uploaded))             # the file you picked
+    my_df = pd.read_excel(name) if name.endswith((".xlsx", ".xls")) else pd.read_csv(name)
+    print(name, "--", my_df.shape[0], "rows; columns:", list(my_df.columns))"""),
+md("""**Option C: a file in your Google Drive (Colab).**  Good for files you'll use again, since Drive doesn't get
+wiped.  Run the next cell (after switching it on) and allow Colab to access your Drive.  Then find your file
+in the 📁 sidebar under `drive/MyDrive/`, hover → ⋮ → **Copy path**, and paste the path into `my_path`."""),
+code("""USE_DRIVE = False   # change to True, then run this cell
+
+if USE_DRIVE:
+    from google.colab import drive
+    drive.mount("/content/drive")
+    my_path = "/content/drive/MyDrive/your_file.csv"   # paste your file's path here
+    my_df = pd.read_csv(my_path)
+    print(my_df.shape[0], "rows; columns:", list(my_df.columns))"""),
+md("""### Plot your data
+
+Change the column names below to columns from **your** data (see the list printed above).  Check the type
+letters too (`:Q` numbers, `:N` categories, `:T` dates -- section 1).
+
+**More than 5,000 rows?** Altair stops with a `MaxRowsError`, to keep your `.json` (and web page) from getting
+huge.  Plot fewer rows or columns, aggregate in pandas first, or use the URL directly (Option A).
+`alt.data_transformers.disable_max_rows()` turns the check off if you're sure."""),
+code("""x_col = "COLUMN_1"    # <- change to one of your columns (a number)
+y_col = "COLUMN_2"    # <- and another
+
+if "my_df" not in globals():
+    print("Load your data with Option A, B or C first")
+elif x_col not in my_df.columns or y_col not in my_df.columns:
+    print("Change x_col and y_col to two of these columns:", list(my_df.columns))
+else:
+    # only the plotted columns get saved inside the .json -- smaller and more private
+    plot_df = my_df[[x_col, y_col]].dropna()
+    my_chart = alt.Chart(plot_df).mark_circle(size=60).encode(
+        x=f"{x_col}:Q",
+        y=f"{y_col}:Q",
+        tooltip=[x_col, y_col],
+    ).properties(
+        title="My data",
+        width="container",
+        height=350,
+    ).interactive()
+
+    my_chart.save(f"{OUT}/my_plot.json")   # then download & upload it, as in section 6
+    display(my_chart)"""),
 
 md("""## Next: put them on your website!
 
-Head back to **Lecture 3.2** to upload these JSON files to `my_assets/json/` on your github.io site and make a
-project page that shows them.
+Head back to **Lecture 3.2** to make a project page on your github.io site that shows the JSON files you
+uploaded to `my_assets/json/` (section 6).
 
 **Try it yourself:** change a plot above -- a different column, mark, color scheme
 (`scale=alt.Scale(scheme="viridis")`), or title -- re-run, re-save, and re-upload.  The

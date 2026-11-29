@@ -163,8 +163,8 @@ the ready-made JSONs are exactly what the notebook saves -- so if your notebook 
 
 ## Upload in the browser
 
-1. Download each starter file (open it on GitHub → ⬇️ "Download raw file")
-2. In **your** repo, click into `my_assets/json` → **Add file → Upload files** → drag in the JSONs → **Commit changes**
+1. Your JSONs: download & unzip them from Colab (Lecture 3.1). Starter files: open each on GitHub → ⬇️ "Download raw file"
+2. In **your** repo, click into `my_assets/json` → **Add file → Upload files** → drag in the `.json` files (not the zip!) → **Commit changes**
 3. Same for `my_assets/pngs` and `projects`
 4. Watch the **Actions** tab, then visit `https://<you>.github.io/projects/`
 
